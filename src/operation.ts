@@ -7,7 +7,7 @@ import { promises as fs } from 'fs'
 import * as os from 'os'
 import * as path from 'path'
 
-/** Public methods exposed as terminal.trzsz by tabby-trzsz 1.0.7. */
+/** Public methods exposed as terminal.trzsz by tabby-trzsz 1.0.9. */
 export interface TransferClient {
     uploadFiles(paths: string[]): Promise<unknown>
     stopTransferringFiles(): void

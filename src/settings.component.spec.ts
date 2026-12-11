@@ -103,9 +103,9 @@ describe('settings persistence with Tabby ConfigProxy', () => {
         // Unsaved edits must remain isolated from the live configuration.
         f.component.draft.files[0].name = 'Unsaved edit'
         expect(f.settings.files[0].name).toBe('Tool')
-        expect(f.component.receiverVersion).toBe('v1.3.0')
+        expect(f.component.receiverVersion).toBe('v1.3.1')
         expect(f.component.receiverCachePath).toBe(
-            '/tmp/tabby-custom/push-toolkit/receivers/v1.3.0',
+            '/tmp/tabby-custom/push-toolkit/receivers/v1.3.1',
         )
     })
 
@@ -189,7 +189,7 @@ describe('receiver download settings', () => {
         f.component.addDownloadSource()
         const source = f.component.draft.receiverCustomSources[0]
         source.name = '内网镜像'
-        source.url = 'https://mirror.example.com/trzsz-v1.3.0-all-platform.tar.gz'
+        source.url = 'https://mirror.example.com/trzsz-v1.3.1-all-platform.tar.gz'
         await f.component.save()
         expect(f.component.error).toBe('')
         expect(f.persisted()?.receiverDownloadSource).toBe(source.id)

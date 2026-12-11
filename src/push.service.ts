@@ -114,7 +114,7 @@ export class PushService {
                 typeof client.isTransferringFiles !== 'function'
             )
                 throw new Error(
-                    'tabby-trzsz 未就绪或接口不兼容。请安装并启用 tabby-trzsz 1.0.7 或兼容的 1.x 版本，重启 Tabby 后重新打开终端。',
+                    'tabby-trzsz 未就绪或接口不兼容。请安装并启用 tabby-trzsz 1.x（最低 1.0.9），重启 Tabby 后重新打开终端。',
                 )
             if (client.isTransferringFiles()) throw new Error('当前终端已有传输正在进行。')
             const settings = JSON.parse(JSON.stringify(this.settings)) as PushSettings

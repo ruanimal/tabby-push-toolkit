@@ -95,7 +95,7 @@ describe('receiver service host networking', () => {
             signal,
             () => undefined,
         )
-        expect(directories).toEqual(['/tmp/tabby/push-toolkit/receivers/v1.3.0'])
+        expect(directories).toEqual(['/tmp/tabby/push-toolkit/receivers/v1.3.1'])
         expect(hostRequire.mock.calls.filter(([name]) => name === '@electron/remote')).toHaveLength(
             1,
         )

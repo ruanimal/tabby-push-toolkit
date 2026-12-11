@@ -52,6 +52,6 @@ describe('shared trzsz plugin ownership', () => {
             readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
         )
         expect(manifest.dependencies['tabby-trzsz']).toBeUndefined()
-        expect(manifest.peerDependencies['tabby-trzsz']).toBe('^1.0.7')
+        expect(manifest.peerDependencies['tabby-trzsz']).toBe('^1.0.9')
     })
 })

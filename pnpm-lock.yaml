@@ -67,8 +67,8 @@ importers:
         specifier: 1.0.231-nightly.0
         version: 1.0.231-nightly.0(a7f3b6904a772d165efa22a9d5509e58)
       tabby-trzsz:
-        specifier: 1.0.7
-        version: 1.0.7
+        specifier: 1.0.9
+        version: 1.0.9
       trzsz:
         specifier: 1.1.6
         version: 1.1.6
@@ -1559,8 +1559,8 @@ packages:
       tabby-core: '*'
       tabby-settings: '*'
 
-  tabby-trzsz@1.0.7:
-    resolution: {integrity: sha512-PQPcSIs7P0F2O8E1nIlw5kg7GTadNMK1ZqICWblzfCopbTRL+W4H+BsGdEWfNiB7JFpkksUEFjUFk4/2+LmUjQ==}
+  tabby-trzsz@1.0.9:
+    resolution: {integrity: sha512-yoQUs/4FdW9bMnCRa0cvj2ZzLgYuwYgBLvUl2wCbPmJLDaI8tPAo2DydD6j10TIe83BNB7ZslFxaH9R/m9+aZg==}
 
   tapable@2.3.3:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
@@ -1604,6 +1604,10 @@ packages:
 
   trzsz@1.1.6:
     resolution: {integrity: sha512-UkUk7xQ96ZNWhmkpqDJxAzi2Zk52siPdHlitI+JtxwpEpYTR98KK/j0CoVrk3DWoLXeFqxNutSeUIOVzP1Eosg==}
+    hasBin: true
+
+  trzsz@1.1.8:
+    resolution: {integrity: sha512-VEf1sVkUGu1WW5Hi0R6lEFNaN4ujvbt+vBsvoErp+EVELkBj9/KyXR4pK9wRedGt6pcf5gRxUpiaETOwBaIG2g==}
     hasBin: true
 
   tslib@1.14.1:
@@ -3155,9 +3159,9 @@ snapshots:
       tabby-core: 1.0.231-nightly.0(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2))(@angular/forms@15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(rxjs@7.8.2)
       tabby-settings: 1.0.231-nightly.0(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2))(@angular/forms@15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(rxjs@7.8.2)(tabby-core@1.0.231-nightly.0(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2))(@angular/forms@15.2.10(@angular/common@15.2.10(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@15.2.10(rxjs@7.8.2))(rxjs@7.8.2))(rxjs@7.8.2))
 
-  tabby-trzsz@1.0.7:
+  tabby-trzsz@1.0.9:
     dependencies:
-      trzsz: 1.1.6
+      trzsz: 1.1.8
 
   tapable@2.3.3: {}
 
@@ -3210,6 +3214,8 @@ snapshots:
       is-number: 7.0.0
 
   trzsz@1.1.6: {}
+
+  trzsz@1.1.8: {}
 
   tslib@1.14.1: {}
 

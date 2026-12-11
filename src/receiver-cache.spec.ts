@@ -96,8 +96,8 @@ describe('fixed release selection', () => {
         ['Linux', 's390x', 's390x-unknown-linux-musl'],
         ['Linux', 'riscv64', 'riscv64gc-unknown-linux-musl'],
         ['Darwin', 'arm64', 'aarch64-apple-darwin'],
-    ])('selects %s/%s from v1.3.0', (platform, architecture, target) => {
-        expect(receiverAsset(platform, architecture)).toBe(`trzsz-v1.3.0-${target}.tar.gz`)
+    ])('selects %s/%s from v1.3.1', (platform, architecture, target) => {
+        expect(receiverAsset(platform, architecture)).toBe(`trzsz-v1.3.1-${target}.tar.gz`)
     })
 
     it('rejects unsupported remote platforms and missing config locations', () => {

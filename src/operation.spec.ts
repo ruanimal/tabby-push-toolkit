@@ -525,7 +525,7 @@ describe('push over a real PTY', () => {
     })
 
     it.skipIf(!process.env.TRZ_ALL_ARCHIVE).each([false, true])(
-        'extracts the real v1.3.0 release through the cache and uploads with kube-exec=%s',
+        'extracts the real v1.3.1 release through the cache and uploads with kube-exec=%s',
         async (kubeExec) => {
             const f = await fixture({
                 published: true,

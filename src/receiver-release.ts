@@ -1,4 +1,4 @@
-export const RECEIVER_VERSION = 'v1.3.0'
+export const RECEIVER_VERSION = 'v1.3.1'
 export const RECEIVER_RELEASE_URL = `https://github.com/ruanimal/trzsz-rs/releases/tag/${RECEIVER_VERSION}`
 export const RECEIVER_ARCHIVE = `trzsz-${RECEIVER_VERSION}-all-platform.tar.gz`
 
